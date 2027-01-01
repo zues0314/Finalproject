@@ -1,0 +1,18 @@
+body { margin: 0; display: flex; min-height: 100vh; background: #14213d; color: #f5f1e8; font-family: "Trebuchet MS", sans-serif; }
+aside { width: 190px; background: #0b1426; padding: 20px; flex-shrink: 0; }
+aside h2 { color: #fca311; font-size: 20px; }
+aside a { display: block; color: #f5f1e8; text-decoration: none; padding: 10px 0; }
+aside a:hover, main a { color: #fca311; }
+main { flex: 1; padding: 30px; max-width: 800px; }
+h1 { color: #fca311; }
+.hero h1 { font-size: 44px; margin-bottom: 0; }
+.box { background: #1f2f52; padding: 20px; border-radius: 8px; max-width: 450px; margin-bottom: 20px; }
+input, textarea, select, button { font: inherit; padding: 10px; border-radius: 6px; border: 0; }
+.box input, .box textarea, .box select, .box button { display: block; width: 100%; box-sizing: border-box; margin-bottom: 10px; }
+button, main a.btn { background: #fca311; color: #14213d; font-weight: bold; cursor: pointer; }
+main a.btn { display: inline-block; padding: 12px 22px; border-radius: 6px; text-decoration: none; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 16px; margin-top: 20px; }
+.card { color: #14213d; background: #eee; padding: 16px; border-radius: 4px; box-shadow: 4px 4px 0 #0005; overflow-wrap: anywhere; }
+.card button { background: #fff8; padding: 5px 9px; margin: 2px; }
+.Happy { background: #ffe066; } .Calm { background: #a8dadc; } .Inspired { background: #ffb4a2; } .Tired { background: #cdb4db; }
+@media (max-width: 600px) { body { display: block; } aside { width: auto; } aside a { display: inline-block; margin-right: 12px; } }

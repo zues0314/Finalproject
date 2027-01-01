@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mood Wall | ArtHaven</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside>
+  <h2>🎨 ArtHaven</h2>
+  <a href="index.html">Home</a><a href="wall.html">Mood Wall</a><a href="profile.html">My Studio</a><a href="about.html">About</a><a href="login.html">Log in</a>
+</aside>
+<main>
+<h1>Mood Wall</h1>
+<form id="noteForm" class="box">
+<select id="mood"><option>Happy</option><option>Calm</option><option>Inspired</option><option>Tired</option></select>
+<textarea id="body" maxlength="200" placeholder="What color is your day?" required></textarea>
+<button id="save">Pin it</button>
+</form>
+<label>Show: <select id="filter"><option>All</option><option>Happy</option><option>Calm</option><option>Inspired</option><option>Tired</option></select></label>
+<div id="notes" class="grid"></div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
